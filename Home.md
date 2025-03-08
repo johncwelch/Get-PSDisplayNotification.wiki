@@ -6,11 +6,11 @@ A module bridging to AppleScript's display notification
 
 	This script is a bridge between PowerShell and the AppleScript Display Notificatin UI primitive. It allows you to send OS notifications from powershell  
   
-	READ THIS PART, BECAUSE DISPLAY NOTIFICATION FROM THE COMMAND LINE IS WIERD AF  
+## READ THIS PART, BECAUSE DISPLAY NOTIFICATION FROM THE COMMAND LINE IS WIERD AF  
   
-		For this to work AT ALL, you have to open Script Editor (not Script Debugger or any other AppleScript tool) and run display notification once. It can be very simple: display notification "test"  
+	For this to work AT ALL, you have to open Script Editor (not Script Debugger or any other AppleScript tool) and run display notification once. It can be very simple: display notification "test"  
   
-		if you have NEVER run that command from script editor, you'll get the "allow notifications from script editor" notifications. YOU HAVE TO PICK "ALLOW" FOR THIS TO WORK. Like sounds, all of it. I do NOT know why, nor do I think i want to, but when you run: osascript -e 'display notification "test notification"' from terminal or a powershell window, the application icon is Script Editor. I do not know why this is used that way, my guess is it's a limitation of notifications and what terminal actually does  
+	If you have NEVER run that command from script editor, you'll get the "allow notifications from script editor" notifications. YOU HAVE TO PICK "ALLOW" FOR THIS TO WORK. Like sounds, all of it. I do NOT know why, nor do I think i want to, but when you run: osascript -e 'display notification "test notification"' from terminal or a powershell window, the application icon is Script Editor. I do not know why this is used that way, my guess is it's a limitation of notifications and what terminal actually does  
   
 ## DESCRIPTION  
 
